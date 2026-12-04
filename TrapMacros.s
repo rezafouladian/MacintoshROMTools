@@ -3592,6 +3592,13 @@ _FlushCacheRange: MACRO
                 _HWPriv
                 ENDM
 
+_WaitForSCSIDevs: MACRO
+                exg.l       D0,A0
+                moveq       #10,D0                  ; WaitForSCSIDevs selector
+                _HWPriv
+                exg.l       D0,A0
+                ENDM
+
 ; _SysError debugger breaks
 _SysBreak:      MACRO
                 move.w      #-490,D0
