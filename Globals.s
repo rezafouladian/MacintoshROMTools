@@ -331,7 +331,7 @@ jDCDReset       EQU         $B48
 LastSPExtra     EQU         $B4C
 MenuDisable     EQU         $B54
 CacheFlags      EQU         $B72                    ; cache flags [byte]
-HSCHandle       EQU.        $B84
+HSCHandle       EQU         $B84
 ROMMapInsert    EQU         $B9E
 RomMapInsert    EQU         $B9E                    ; (byte) determines if we should link in map
 IntlSpec        EQU         $BA0                    ; (long) - ptr to extra Intl data
