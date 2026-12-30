@@ -65,9 +65,9 @@ slim1RegBase    EQU         $F00030
 slimStatusReg   EQU         $0                      ; Offset to SLIM status register
 slimReadOnly    EQU         2
 slimInserted    EQU         3
-slimEjectReg    EQU         $20
+slimEjectReg    EQU         $10
 slimNotEjecting EQU         3
-slimProtectReg  EQU         $30
+slimProtectReg  EQU         $20
 slimNoWrites    EQU         3
 
 HiIntMask       EQU         $300
